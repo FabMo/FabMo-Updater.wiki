@@ -67,3 +67,17 @@ To deliver an update there are a couple of core functions, and everything else m
  * Lock partitions
  * Restart services
  
+** Implied from the above requirements, an update package should contain (at least) **
+ * A manifest that includes:
+   * The product to update
+   * The new product version
+   * A minimum version for the updater to successfully execute (ie you need at least updater 2.1 to run this package)
+   * A changelog
+   * An MD5 Sum
+   * A platform and operating system specification
+   * A list of affected services
+ * A list of operations to be conducted in order, which may include
+   * Deleting files/directories
+   * Copying files/directories (may be expanded from tarball)
+   * Add/Update/Delete configuration JSON values
+
