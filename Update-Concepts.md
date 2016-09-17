@@ -67,7 +67,8 @@ To deliver an update there are a couple of core functions, and everything else m
  * Lock partitions
  * Restart services
  
-** Implied from the above requirements, an update package should contain (at least) **
+**Implied from the above requirements, an update package should contain (at least)**
+
  * A manifest that includes:
    * The product to update
    * The new product version
@@ -81,3 +82,23 @@ To deliver an update there are a couple of core functions, and everything else m
    * Copying files/directories (may be expanded from tarball)
    * Add/Update/Delete configuration JSON values
 
+```
+{
+   product : 'FabMo-Engine',
+   repository : 'https://github.com/FabMo/FabMo-Engine.git'
+   os : 'linux',
+   platform : 'edison',
+   version : '1.2.3',
+   md5 : '3b85ec9ab2984b91070128be6aae25eb',
+   changeLogFile : 'changelog.txt',
+   services : ['fabmo'],
+   operations : [
+      {
+         op : 'deleteFiles'
+         paths : [
+            '/fabmo/engine/*'
+            '/opt/fabmo/log'
+         ]
+      }
+   ]
+}
