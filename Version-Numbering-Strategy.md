@@ -1,4 +1,4 @@
-# FabMo Product Version Numbering, File Naming, and Metadata Storing Strategy
+# FabMo Product Version Numbering Strategy
 
 ## Dev, RC, Release
 Software packages in the FabMo ecosystem are broken up into development (dev) ,release candidate (rc) and release (rel) packages.  Packages of all types are meant to be installable alongside one another, but the process and lifecycle of each type of package may be different.
