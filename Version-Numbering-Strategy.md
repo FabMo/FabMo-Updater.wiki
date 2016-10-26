@@ -1,4 +1,5 @@
-# FabMo Product Version Numbering Strategy
+## Objective
+The purpose of this document is to provide an explanation of, and authoritative reference for, the version numbering strategy for all FabMo products, which at the time of this writing, includes the FabMo Engine and the FabMo Updater.
 
 ## Dev, RC, Release
 Software packages in the FabMo ecosystem are broken up into development (dev) ,release candidate (rc) and release (rel) packages.  Packages of all types are meant to be installable alongside one another, but the process and lifecycle of each type of package may be different.
