@@ -12,6 +12,9 @@ The version number of a development package takes the form: `v1.2.3-Xabcdef!-dev
 ## Release Candidate Packages
 A release candidate is also built from a snapshot of code that is currently in development.  It is in mostly the same as a development package, except that a release candidate package uses the version number for the upcoming release, rather than the most recently released ancestor.  Release candidate packages have a version number of the form `v1.2.4-[x]abcdef-rc` with the hash and SCM identity having the same meaning as described above in the development packages section.  
 
+## Release Packages
+Release packages are the simplest type of releases.  They correspond directly to an annotated tag (in git) and have a version number of the form `v1.2.3` in which the numbers correspond to the major, minor and patch release numbers respectively.  With released packages, there are fewer opportunities for irregularity, and because tags point directly to a commit hash, it is straightforward to point to the actual source code of the release given the version number, so long as the tag is intact.  For this reason, it is best practice never to delete a tag that corresponds to a released version, or the link between a versioned release package and the source code that corresponds to it will be lost.
+
 ## Version Number Examples
 
  * `v1.2.3` - Major release 1, minor release 2, patch release 3.  RELEASED code.
