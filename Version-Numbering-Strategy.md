@@ -22,3 +22,9 @@ Release packages are the simplest type of releases.  They correspond directly to
  * `v1.2.4-ga1bb679-rc` - Release candidate for version 1.2.4 - this is the same code as the development version 
  * above, but will become v1.2.4 if the code is released.
  * `v1.2.3-gbb1347a-dev` - Development snapshot @ commit bb1347a - There is no way to know if this is on the same development branch, or is older or newer than the development version listed above, unless you go to the source repository, and compare the commits yourself.  This might be seen as an encumberance, but has the advantage of being authoritative, at least.
+
+## FAQ (Frequently Asked Questions)
+
+### What is the difference between the "dev" release and the master?  Are they the same thing?
+
+A development or dev release is a type of release, whereas `master` is the name of a branch.  A dev release can be built from the master, but it can also be built from any other branch.  Our standard practice is to regularly build a development release from the master for the testing of cutting-edge features.  If you've got a dev release on your tool, there's a good chance it's built from the master branch, but this isn't required, just our typical workflow.  It may be that for the purposes of testing a specific feature that is being developed in a branch, a dev release might be built from that branch instead, although this doesn't happen frequently.  If you're on a development release and you ever want to know where the source code came from, though, there's good news:  You can always use the commit hash to look it up on github.
